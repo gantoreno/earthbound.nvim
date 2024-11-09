@@ -160,7 +160,7 @@ return {
   ['@label.json'] = { fg = colors.blue },
 
   -- lua
-  ['@constructor.lua'] = { fg = colors.orange },
+  ['@constructor.lua'] = { link = 'Normal' },
   ['@variable.lua'] = { link = '@variable' },
 
   -- PHP
