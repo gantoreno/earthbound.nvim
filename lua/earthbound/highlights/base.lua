@@ -1,3 +1,5 @@
+local blend = require('earthbound.utils.colors').blend
+
 local editor = require('earthbound.palettes.earthbound').editor
 local syntax = require('earthbound.palettes.earthbound').syntax
 local colors = require('earthbound.palettes.earthbound').colors
@@ -74,4 +76,11 @@ return {
 
   StatusLine = { bg = editor.highlight, fg = syntax.muted },
   StatusLineNC = { bg = editor.highlight, fg = syntax.muted },
+
+  MoreMsg = { fg = colors.cyan },
+  ModeMsg = { fg = colors.green },
+
+  DiffAdd = { fg = colors.green, bg = blend(colors.green, editor.background, 10) },
+  DiffChange = { fg = colors.yellow, bg = blend(colors.yellow, editor.background, 10) },
+  DiffDelete = { fg = colors.red, bg = blend(colors.red, editor.background, 10) },
 }
