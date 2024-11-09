@@ -2,7 +2,12 @@ local M = {}
 
 local function decimalToHex(decimal)
   local hex = string.format('%02x', math.floor(decimal * 255))
+
   return hex
+end
+
+local function hexToDecimal(hex)
+  return tonumber(hex, 16) / 255
 end
 
 M.hsl = function(h, s, l)
@@ -39,6 +44,25 @@ M.hsl = function(h, s, l)
   end
 
   return '#' .. decimalToHex(r) .. decimalToHex(g) .. decimalToHex(b)
+end
+
+M.blend = function(hex1, hex2, ratio)
+  hex1 = hex1:gsub('#', '')
+  hex2 = hex2:gsub('#', '')
+
+  local r1 = tonumber(hex1:sub(1, 2), 16)
+  local g1 = tonumber(hex1:sub(3, 4), 16)
+  local b1 = tonumber(hex1:sub(5, 6), 16)
+
+  local r2 = tonumber(hex2:sub(1, 2), 16)
+  local g2 = tonumber(hex2:sub(3, 4), 16)
+  local b2 = tonumber(hex2:sub(5, 6), 16)
+
+  local r3 = math.min(r1, r2) + math.abs(r1 - r2) * (ratio / 100)
+  local g3 = math.min(g1, g2) + math.abs(g1 - g2) * (ratio / 100)
+  local b3 = math.min(b1, b2) + math.abs(b1 - b2) * (ratio / 100)
+
+  return string.format('#%02x%02x%02x', r3, g3, b3)
 end
 
 return M

@@ -28,7 +28,7 @@ M.apply = function()
   local groups = {}
 
   -- General
-  load_builtin(groups, 'builtin')
+  load_builtin(groups, 'base')
   load_builtin(groups, 'treesitter')
   load_builtin(groups, 'lsp')
 
@@ -40,6 +40,8 @@ M.apply = function()
   load_plugin(groups, 'ibl')
   load_plugin(groups, 'noice')
   load_plugin(groups, 'nvim-tree')
+  load_plugin(groups, 'nvim-web-devicons')
+  load_plugin(groups, 'render-markdown')
   load_plugin(groups, 'telescope')
   load_plugin(groups, 'treesitter-context')
   load_plugin(groups, 'which-key')

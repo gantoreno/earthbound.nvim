@@ -69,4 +69,9 @@ return {
   Todo = { fg = colors.blue },
 
   IncSearch = { fg = editor.background, bg = colors.yellow },
+
+  Title = { fg = colors.yellow, bold = true },
+
+  StatusLine = { bg = editor.highlight, fg = syntax.muted },
+  StatusLineNC = { bg = editor.highlight, fg = syntax.muted },
 }
