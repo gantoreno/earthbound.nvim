@@ -41,6 +41,7 @@ M.apply = function()
   load_plugin(groups, 'noice')
   load_plugin(groups, 'nvim-tree')
   load_plugin(groups, 'telescope')
+  load_plugin(groups, 'treesitter-context')
   load_plugin(groups, 'which-key')
 
   for group, highlights in pairs(groups) do

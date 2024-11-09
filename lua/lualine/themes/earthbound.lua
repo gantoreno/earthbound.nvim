@@ -4,7 +4,7 @@ local colors = require('earthbound.palettes.earthbound').colors
 
 return {
   normal = {
-    a = { fg = editor.background, bg = colors.blue, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.blue },
     b = { fg = syntax.normal, bg = editor.section },
     c = { fg = syntax.muted, bg = editor.highlight },
   },
