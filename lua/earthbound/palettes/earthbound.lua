@@ -24,13 +24,13 @@ M.syntax = {
 }
 
 M.colors = {
-  red = '#FF838B',
-  orange = '#F5983A',
-  yellow = '#DFAB25',
-  green = '#87C05F',
-  cyan = '#4AC2B8',
-  blue = '#5EB7FF',
-  purple = '#DD97F1',
+  red = '#ff9da4',
+  orange = '#ffb964',
+  yellow = '#f5d595',
+  green = '#d1f1a9',
+  cyan = '#bbffff',
+  blue = '#bbdaff',
+  purple = '#ebbbff',
   text = '#CACBCE',
   comment = '#62656A',
   mute = '#494B50',
