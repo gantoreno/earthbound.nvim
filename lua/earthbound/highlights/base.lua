@@ -74,6 +74,8 @@ return {
 
   Title = { fg = colors.yellow, bold = true },
 
+  Question = { fg = colors.yellow },
+
   StatusLine = { bg = editor.highlight, fg = syntax.muted },
   StatusLineNC = { bg = editor.highlight, fg = syntax.muted },
 
