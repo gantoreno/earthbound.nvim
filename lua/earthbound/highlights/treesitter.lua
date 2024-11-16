@@ -1,6 +1,5 @@
 local colors = require('earthbound.palettes.earthbound').colors
--- local editor = require('earthbound.palettes.earthbound').editor
--- local syntax = require('earthbound.palettes.earthbound').syntax
+local syntax = require('earthbound.palettes.earthbound').syntax
 
 return {
   -- identifiers
@@ -294,4 +293,7 @@ return {
 
   -- rust
   ['@namespace.rust'] = { link = '@module.rust' },
+
+  -- astro
+  ['@punctuation.delimiter.astro'] = { fg = syntax.disabled },
 }

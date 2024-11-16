@@ -23,6 +23,7 @@ return {
 
   Directory = { fg = colors.blue },
 
+  WinBar = { fg = syntax.normal, bg = editor.background },
   WinSeparator = { fg = editor.border },
 
   NormalFloat = { bg = editor.background },
