@@ -1,28 +1,31 @@
 local hsl = require('earthbound.utils.colors').hsl
 
+local global_hue = 220
+local global_saturation = 0
+
 local M = {}
 
 -- stylua: ignore
 M.editor = {
-  border        = hsl(220, 8, 16),
-  outline       = hsl(220, 8, 24),
-  guide         = hsl(220, 8, 32),
+  border        = hsl(global_hue, global_saturation, 16),
+  outline       = hsl(global_hue, global_saturation, 24),
+  guide         = hsl(global_hue, global_saturation, 32),
 
-  sidebar       = hsl(220, 8, 10),
-  float         = hsl(220, 8, 10),
-  background    = hsl(220, 8, 12),
+  sidebar       = hsl(global_hue, global_saturation, 10),
+  float         = hsl(global_hue, global_saturation, 10),
+  background    = hsl(global_hue, global_saturation, 12),
 
-  highlight     = hsl(220, 8, 18),
-  selection     = hsl(220, 8, 20),
-  section       = hsl(220, 8, 22),
-  block         = hsl(220, 8, 32),
+  highlight     = hsl(global_hue, global_saturation, 18),
+  selection     = hsl(global_hue, global_saturation, 20),
+  section       = hsl(global_hue, global_saturation, 22),
+  block         = hsl(global_hue, global_saturation, 32),
 }
 
 -- stylua: ignore
 M.syntax = {
-  normal        = hsl(220, 8, 80),
-  muted         = hsl(220, 8, 60),
-  disabled      = hsl(220, 8, 40),
+  normal        = hsl(global_hue, global_saturation, 80),
+  muted         = hsl(global_hue, global_saturation, 60),
+  disabled      = hsl(global_hue, global_saturation, 40),
 }
 
 -- stylua: ignore
@@ -34,9 +37,9 @@ M.colors = {
   cyan          = '#bbffff',
   blue          = '#bbdaff',
   purple        = '#ebbbff',
-  text          = '#CACBCE',
-  comment       = '#62656A',
-  mute          = '#494B50',
+  text          = '#CCCCCC',
+  comment       = '#646464',
+  mute          = '#4A4A4A',
 }
 
 -- stylua: ignore
