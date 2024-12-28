@@ -33,7 +33,6 @@ M.apply = function()
   load_builtin(groups, 'lsp')
 
   -- Plugins
-  load_plugin(groups, 'bufferline')
   load_plugin(groups, 'cmp')
   load_plugin(groups, 'floaterm')
   load_plugin(groups, 'gitsigns')
