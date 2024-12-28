@@ -37,6 +37,7 @@ M.colors = {
   cyan          = '#bbffff',
   blue          = '#bbdaff',
   purple        = '#ebbbff',
+  pink          = '#F5ACD2',
   text          = '#CCCCCC',
   comment       = '#646464',
   mute          = '#4A4A4A',
