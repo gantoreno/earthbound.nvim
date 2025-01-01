@@ -7,18 +7,18 @@ local M = {}
 
 -- stylua: ignore
 M.editor = {
-  border        = hsl(global_hue, global_saturation, 16),
-  outline       = hsl(global_hue, global_saturation, 24),
-  guide         = hsl(global_hue, global_saturation, 32),
+  border        = hsl(global_hue, global_saturation, 14),
+  outline       = hsl(global_hue, global_saturation, 22),
+  guide         = hsl(global_hue, global_saturation, 30),
 
-  sidebar       = hsl(global_hue, global_saturation, 10),
-  float         = hsl(global_hue, global_saturation, 10),
-  background    = hsl(global_hue, global_saturation, 12),
+  sidebar       = hsl(global_hue, global_saturation, 8),
+  float         = hsl(global_hue, global_saturation, 8),
+  background    = hsl(global_hue, global_saturation, 10),
 
-  highlight     = hsl(global_hue, global_saturation, 18),
-  selection     = hsl(global_hue, global_saturation, 20),
-  section       = hsl(global_hue, global_saturation, 22),
-  block         = hsl(global_hue, global_saturation, 32),
+  highlight     = hsl(global_hue, global_saturation, 16),
+  selection     = hsl(global_hue, global_saturation, 18),
+  section       = hsl(global_hue, global_saturation, 20),
+  block         = hsl(global_hue, global_saturation, 30),
 }
 
 -- stylua: ignore
@@ -37,7 +37,7 @@ M.colors = {
   cyan          = '#bbffff',
   blue          = '#bbdaff',
   purple        = '#ebbbff',
-  pink          = '#F5ACD2',
+  pink          = '#f5acd2',
   text          = '#CCCCCC',
   comment       = '#646464',
   mute          = '#4A4A4A',
