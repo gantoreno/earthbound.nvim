@@ -30,17 +30,17 @@ M.syntax = {
 
 -- stylua: ignore
 M.colors = {
-  red           = '#ff9da4',
-  orange        = '#ffb964',
-  yellow        = '#f5d595',
-  green         = '#d1f1a9',
-  cyan          = '#bbffff',
-  blue          = '#bbdaff',
-  purple        = '#ebbbff',
-  pink          = '#f5acd2',
-  text          = '#CCCCCC',
+  red           = '#ff838b',
+  orange        = '#f5983a',
+  yellow        = '#dfab25',
+  green         = '#87c05f',
+  cyan          = '#4ac2b8',
+  blue          = '#5eb7ff',
+  purple        = '#dd97f1',
+  pink          = '#ee8dbe',
+  text          = '#cccccc',
   comment       = '#646464',
-  mute          = '#4A4A4A',
+  mute          = '#4a4a4a',
 }
 
 -- stylua: ignore

@@ -9,23 +9,23 @@ return {
     c = { fg = syntax.muted, bg = editor.highlight },
   },
   insert = {
-    a = { fg = editor.background, bg = colors.green, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.green },
   },
   visual = {
-    a = { fg = editor.background, bg = colors.purple, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.purple },
   },
   replace = {
-    a = { fg = editor.background, bg = colors.red, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.red },
   },
   command = {
-    a = { fg = editor.background, bg = colors.yellow, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.yellow },
   },
   terminal = {
-    a = { fg = editor.background, bg = colors.orange, gui = 'bold' },
+    a = { fg = editor.background, bg = colors.orange },
   },
   inactive = {
-    a = { fg = syntax.disabled, bg = editor.background, gui = 'bold' },
-    b = { fg = syntax.disabled, bg = editor.background, gui = 'bold' },
-    c = { fg = syntax.disabled, bg = editor.background, gui = 'bold' },
+    a = { fg = syntax.disabled, bg = editor.background },
+    b = { fg = syntax.disabled, bg = editor.background },
+    c = { fg = syntax.disabled, bg = editor.background },
   },
 }
